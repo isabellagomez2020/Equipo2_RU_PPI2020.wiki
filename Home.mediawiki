@@ -1,0 +1,71 @@
+Welcome to the Equipo2_RU_PPI2020 wiki!
+
+ 
+     La situación problema
+
+Durante muchos años he evidenciado viendo a mi madre trabajar vendiendo mercancía americana de forma independiente que no tiene un control de lo que vende, a quien le vende y cuanto le queda de ganancia y muchas veces ella piensa que no está obteniendo las ganancias suficientes, puesto que ella lleva la gran mayoría de sus cuentas en forma mental o en cuaderno. Actualmente ella tiene demoras para que a los clientes les llegue el pedido porque ella a veces olvida a quien le vendió y muchas el domiciliario no lleva la mercancía a tiempo, la venta la realiza a través de redes sociales.
+Por medio de una aplicación web desarrollada en Android permitir tener un control de los clientes, los productos y las ventas y así mejorar el proceso de atención al cliente y el control de las ganancias.
+ 
+  Identificar y describir interesados
+
+Usuario (Mi mama)
+
+Administradora (Isabella)
+ 
+Nombre	Mi mama
+
+Función	Usuario
+
+Relevancia	Alta
+
+Rol en el sistema	Persona que usara el sistema
+
+Contacto	Eliana@gmail.com
+
+Responsabilidad	Registrar la información de los productos y los clientes.
+
+Conocimiento	Conocimientos básicos de informatica
+
+Disponibilidad	Completo
+
+Objetivos	Es el usuario final por lo tanto necesita del sistema y se deben cumplir con los requisitos propuestos.
+ 
+ 
+ 
+Nombre	Isabella Gómez 
+
+Función	Administradora
+
+Relevancia	Alta
+
+Rol en el sistema	Persona que administrara el sistema
+
+Contacto	isabella@gmail.com
+
+Responsabilidad	Programara la información de los productos y los clientes, los usuarios y las ventas.
+Conocimiento	Conocimientos en programación
+
+Disponibilidad	Completo
+
+Objetivos	Es el usuario responsable de la programación de la aplicación.
+ 
+ 
+ 
+ Hacer tablero de visión del producto
+
+5. Redactar la descripción de visión del producto.
+ 
+Es un producto para las personas que hacen ventas vía redes sociales que busca mejorar el proceso de ventas de ropa americana se llama Isabella te lo vende y es una plataforma vía móvil que permitirá registrar, editar y listar la información de los productos, los clientes y las ventas a diferencia de hacer las ventas vía WhatsApp va a permitir tener un control de los clientes y de los productos que se le vende a cada uno
+ 
+6. Implementar el tablero de visión del producto.
+Visión Es un producto para las personas que hacen ventas vía redes sociales que busca mejorar el proceso de ventas de ropa americana se llama Isabella te lo vende y es una plataforma vía móvil que permitirá registrar, editar y listar la información de los productos, los clientes y las ventas a diferencia de hacer las ventas vía WhatsApp va a permitir tener un control de los clientes y de los productos que se le vende a cada uno
+ 
+Interesados 	Necesidades	Características del producto	Beneficios
+Usuario
+ 
+ 
+ 	Tener una aplicación que le permita gestionar los clientes los productos y las ventas	Debe permitir la gestión de los productos que se vende y que  
+ 	Tener un control de los clientes, los productos y las ventas de la mercacia
+Administrador	Implementar un sistema de acuerdo con las necesidades del cliente	La aplicación debe de cumplir con las necesidades que estipula el usuario	Aprender conceptos nuevos de programacion
+ 
+ 
