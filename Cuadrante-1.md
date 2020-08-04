@@ -27,8 +27,6 @@ Administradores (Isabella, Yury, Felipe)
 
 <h1> Hacer tablero de visión del producto </h1>
 
-5. Redactar la descripción de visión del producto.
- 
 ![](https://github.com/isabellagomez2020/Equipo2_RU_PPI2020/blob/circleci-project-setup/Tablero%20de%20Visi%C3%B3n.png)
  
  
