@@ -1,1 +1,0 @@
-![](https://github.com/isabellagomez2020/Equipo2_RU_PPI2020/blob/circleci-project-setup/Diagrama%20espina%20de%20pescado.png)
