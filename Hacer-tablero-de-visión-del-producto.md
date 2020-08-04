@@ -1,1 +1,0 @@
-![](https://github.com/isabellagomez2020/Equipo2_RU_PPI2020/blob/circleci-project-setup/Tablero%20vision.png)
