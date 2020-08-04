@@ -32,3 +32,6 @@ Administradores (Isabella, Yury, Felipe)
 ![](https://github.com/isabellagomez2020/Equipo2_RU_PPI2020/blob/circleci-project-setup/Tablero%20de%20Visi%C3%B3n.png)
  
  
+<h1> Realizar validación con al menos 5 usuarios </h1>
+![](https://github.com/isabellagomez2020/Equipo2_RU_PPI2020/blob/circleci-project-setup/Validaciones%201.png)
+![](https://github.com/isabellagomez2020/Equipo2_RU_PPI2020/blob/circleci-project-setup/Validaciones%202.png)
