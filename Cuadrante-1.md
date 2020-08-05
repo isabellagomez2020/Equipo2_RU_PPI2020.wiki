@@ -1,19 +1,20 @@
-<h1> Definir titulo del proyecto </h1>
+#  Definir titulo del proyecto 
  
-<h1> -- Isabella te lo vende -- </h1>
+ ## Isabella te lo vende
  
-<h1> Realizar diagrama de espina de pescado </h1>
+#  Realizar diagrama de espina de pescado </h1
 
-![](https://github.com/isabellagomez2020/Equipo2_RU_PPI2020/blob/circleci-project-setup/Diagrama%20espina%20de%20pescado.png)
+<a href="https://ibb.co/PxSVJf8"><img src="https://i.ibb.co/BL1YvSR/espina.png" alt="espina" border="0"></a>
 
-<h1> La situación problema </h1>
+ # La situación problema 
 
-Durante muchos años he evidenciado viendo a mi madre trabajar vendiendo mercancía americana de forma independiente que no tiene un control de lo que vende, a quien le vende y cuanto le queda de ganancia y muchas veces ella piensa que no está obteniendo las ganancias suficientes, puesto que ella lleva la gran mayoría de sus cuentas en forma mental o en cuaderno. Actualmente ella tiene demoras para que a los clientes les llegue el pedido porque ella a veces olvida a quien le vendió y muchas el domiciliario no lleva la mercancía a tiempo, la venta la realiza a través de redes sociales.
-Por medio de una aplicación web desarrollada en Android permitir tener un control de los clientes, los productos y las ventas y así mejorar el proceso de atención al cliente y el control de las ganancias.
+Durante muchos años se ha evidenciado la empresa (nombre) vender mercancía americana de forma independiente y no se tiene un control de lo que se vende, a quien se le vende y cuando queda de ganancia, muchas veces se ve que no se está teniendo ganancias suficientes, puesto que la empresa lleva la gran mayoría de sus cuentas de forma mental o apuntadas en un cuaderno. Actualmente se tienen demoras para que los clientes les lleguen sus pedidos porque a veces hay olvido a quien se le vendió y en muchas ocasiones el domiciliario no entrega la mercancía a tiempo. La venta se realiza a través de redes sociales. 
 
-<h1> Identificar y describir interesados </h1>
 
-Usuario (Mi mama)
+#  Identificar y describir interesados 
+
+Usuario: toda persona que necesite del servicio
+(Mi mama)
 
 Administradores (Isabella, Yury, Felipe)
  
@@ -25,12 +26,12 @@ Administradores (Isabella, Yury, Felipe)
  
 ![](https://github.com/isabellagomez2020/Equipo2_RU_PPI2020/blob/circleci-project-setup/Cuadro%20Interesados%20Felipe.png)
 
-<h1> Hacer tablero de visión del producto </h1>
+#  Hacer tablero de visión del producto 
 
 ![](https://github.com/isabellagomez2020/Equipo2_RU_PPI2020/blob/circleci-project-setup/Tablero%20de%20Visi%C3%B3n.png)
  
  
-<h1> Realizar validación con al menos 5 usuarios </h1>
+#  Realizar validación con al menos 5 usuarios 
 
 ![](https://github.com/isabellagomez2020/Equipo2_RU_PPI2020/blob/circleci-project-setup/Validaciones%201.png)
 
