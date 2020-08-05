@@ -2,7 +2,7 @@
  
  ## Isabella te lo vende
  
-#  Realizar diagrama de espina de pescado </h1
+#  Realizar diagrama de espina de pescado 
 
 <a href="https://ibb.co/PxSVJf8"><img src="https://i.ibb.co/BL1YvSR/espina.png" alt="espina" border="0"></a>
 
@@ -14,12 +14,14 @@ Durante muchos años se ha evidenciado la empresa theisa.store vender mercancía
 #  Identificar y describir interesados 
 
 Usuario: toda persona que necesite del servicio
-(Mi mama)
+(Eliana)
 
 Administradores (Isabella, Yury, Felipe)
- 
-![](https://github.com/isabellagomez2020/Equipo2_RU_PPI2020/blob/circleci-project-setup/Cuadro%20Interesados%20Usuario.png)
- 
+
+<a href="https://ibb.co/1Zsmc2R"><img src="https://i.ibb.co/jhVrt43/Captura1.png" alt="Captura1" border="0"></a>
+
+<a href="https://ibb.co/6sQNZCV"><img src="https://i.ibb.co/LpKvP7b/Captura2.png" alt="Captura2" border="0"></a>
+
 ![](https://github.com/isabellagomez2020/Equipo2_RU_PPI2020/blob/circleci-project-setup/Cuadro%20Interesados%20Isabella.png)
  
 ![](https://github.com/isabellagomez2020/Equipo2_RU_PPI2020/blob/circleci-project-setup/Cuadro%20Interesados%20Yury.png)
@@ -28,7 +30,7 @@ Administradores (Isabella, Yury, Felipe)
 
 #  Hacer tablero de visión del producto 
 
-![](https://github.com/isabellagomez2020/Equipo2_RU_PPI2020/blob/circleci-project-setup/Tablero%20de%20Visi%C3%B3n.png)
+<a href="https://ibb.co/HnXk5SS"><img src="https://i.ibb.co/MM93Fvv/Captura3.png" alt="Captura3" border="0"></a>
  
  
 #  Realizar validación con al menos 5 usuarios 
