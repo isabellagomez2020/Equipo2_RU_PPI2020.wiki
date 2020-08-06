@@ -14,7 +14,23 @@
 
 # Prototipo de baja fidelidad
 
+<a href="https://ibb.co/ccNtrtM"><img src="https://i.ibb.co/d0Q6561/1.jpg" alt="1" border="0"></a>
+
+<a href="https://ibb.co/DgD1LfF"><img src="https://i.ibb.co/G3vdFQD/5cd5d758-74ad-4df9-afb6-da6e5c334aba.jpg" alt="5cd5d758-74ad-4df9-afb6-da6e5c334aba" border="0"></a>
+
+<a href="https://ibb.co/XJpGvQt"><img src="https://i.ibb.co/q192PSp/0bff0f80-4b17-4c3b-8d56-3cffc3ac103e.jpg" alt="0bff0f80-4b17-4c3b-8d56-3cffc3ac103e" border="0"></a>
+
+<a href="https://ibb.co/N73mg3V"><img src="https://i.ibb.co/pnPR6P0/dd53b6cc-26c9-45ca-8a0e-46b78b458217.jpg" alt="dd53b6cc-26c9-45ca-8a0e-46b78b458217" border="0"></a>
+
+<a href="https://ibb.co/qs3SJKp"><img src="https://i.ibb.co/Z8pj25x/8e02c245-d9cf-4fd5-ac2a-2ffa8cac32e2.jpg" alt="8e02c245-d9cf-4fd5-ac2a-2ffa8cac32e2" border="0"></a>
+
+<a href="https://ibb.co/5TdhXZz"><img src="https://i.ibb.co/Y26B4gK/d45a44c6-e5b2-42c6-85db-c92b106a879c.jpg" alt="d45a44c6-e5b2-42c6-85db-c92b106a879c" border="0"></a>
+
+<a href="https://ibb.co/HpyfY1P"><img src="https://i.ibb.co/Kzgp7Rs/60042236-155f-4411-853d-d9e88844b70e.jpg" alt="60042236-155f-4411-853d-d9e88844b70e" border="0"></a>
+
 # Validaciones
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/fGvRXQK/Captura2.png" alt="Captura2" border="0"></a>
 
 # Cuadro metodologia OOUX
 
