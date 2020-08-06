@@ -15,3 +15,7 @@
 # Prototipo de baja fidelidad
 
 # Validaciones
+
+# Cuadro metodologia OOUX
+
+<a href="https://ibb.co/SvtKxXk"><img src="https://i.ibb.co/6sH4ZRK/Captura7.png" alt="Captura7" border="0"></a>
