@@ -8,7 +8,7 @@
 
  # La situación problema 
 
-Durante muchos años se ha evidenciado la empresa theisa.store vender mercancía americana de forma independiente y no se tiene un control de lo que se vende, a quien se le vende y cuando queda de ganancia, muchas veces se ve que no se está teniendo ganancias suficientes, puesto que la empresa lleva la gran mayoría de sus cuentas de forma mental o apuntadas en un cuaderno. Actualmente se tienen demoras para que los clientes les lleguen sus pedidos porque a veces hay olvido a quien se le vendió y en muchas ocasiones el domiciliario no entrega la mercancía a tiempo. La venta se realiza a través de redes sociales. 
+Durante muchos años se ha evidenciado la empresa theisa.store vender mercancía americana de forma independiente y no se tiene un control de lo que se vende, a quien se le vende y cuanto queda de ganancia, muchas veces se ve que no se está teniendo ganancias suficientes, puesto que la empresa lleva la gran mayoría de sus cuentas de forma mental o apuntadas en un cuaderno. Actualmente se tienen demoras para que a los clientes les lleguen sus pedidos porque a veces hay olvido a quien se le vendió y en muchas ocasiones el domiciliario no entrega la mercancía a tiempo. La venta se realiza a través de redes sociales. 
 
 
 #  Identificar y describir interesados 
