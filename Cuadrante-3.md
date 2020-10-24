@@ -17,3 +17,5 @@
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/WtnBsRy/Captura7.png" alt="Captura7" border="0"></a>
 
 # Modelo entidad-relación
+
+<a href="https://ibb.co/0YfrkzJ"><img src="https://i.ibb.co/vLJkbMz/f3b48524-e930-40a9-a4f1-eeeacca1cdae.jpg" alt="f3b48524-e930-40a9-a4f1-eeeacca1cdae" border="0"></a>
