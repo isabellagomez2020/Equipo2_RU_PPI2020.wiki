@@ -39,4 +39,6 @@ Administradores (Isabella, Yury, Felipe)
 
 ![](https://github.com/isabellagomez2020/Equipo2_RU_PPI2020/blob/circleci-project-setup/Validaciones%202.png)
 
+![](https://ibb.co/1MVfn3x)
+
 <a href="https://ibb.co/fQHbNs8"><img src="https://i.ibb.co/DLQNMZG/Captura.png" alt="Captura" border="0"></a>
