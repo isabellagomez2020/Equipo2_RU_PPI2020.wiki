@@ -15,3 +15,12 @@
 # Modelo entidad-relación
 
 <a href="https://ibb.co/0YfrkzJ"><img src="https://i.ibb.co/vLJkbMz/f3b48524-e930-40a9-a4f1-eeeacca1cdae.jpg" alt="f3b48524-e930-40a9-a4f1-eeeacca1cdae" border="0"></a>
+
+# Diseño del modelo lógico de datos 
+
+# Construcción de la BD haciendo uso de MySQL
+
+<a href="https://ibb.co/PgNDkcD"><img src="https://i.ibb.co/hVyY0BY/8eeaed04-0556-41af-b4bd-d0db02479539.jpg" alt="8eeaed04-0556-41af-b4bd-d0db02479539" border="0"></a>
+<a href="https://ibb.co/wdtzy5X"><img src="https://i.ibb.co/Rg8D2Rm/85e9dd59-6683-4d81-ac41-5110307f3a59.jpg" alt="85e9dd59-6683-4d81-ac41-5110307f3a59" border="0"></a>
+<a href="https://ibb.co/1d18SdN"><img src="https://i.ibb.co/jWmgpWY/d598438d-ec9a-4169-8fa4-dba1ba64c10c.jpg" alt="d598438d-ec9a-4169-8fa4-dba1ba64c10c" border="0"></a>
+<a href="https://ibb.co/Jvzb1Ny"><img src="https://i.ibb.co/StK1j2d/f054f7ce-942f-43e0-9fa1-509a2ba4bc81.jpg" alt="f054f7ce-942f-43e0-9fa1-509a2ba4bc81" border="0"></a>
