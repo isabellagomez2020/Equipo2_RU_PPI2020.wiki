@@ -46,6 +46,6 @@ https://marvelapp.com/prototype/24j0fdeg
 
 # Flujo de tareas
 
-<a href="https://ibb.co/ByyxzPf"><img src="https://i.ibb.co/k44fHyG/c13f5576-72e4-405f-940c-4a7e230438e7.jpg" alt="c13f5576-72e4-405f-940c-4a7e230438e7" border="0"></a>
+<a href="https://ibb.co/JrK95s7"><img src="https://i.ibb.co/gt3xzRT/58bc1da3-c849-41a9-9838-93480ad2dcfd.jpg" alt="58bc1da3-c849-41a9-9838-93480ad2dcfd" border="0"></a>
 
-<a href="https://ibb.co/RSs771W"><img src="https://i.ibb.co/thv33S5/159b99b6-1fcb-48d0-bbc0-b12bc168b94e.jpg" alt="159b99b6-1fcb-48d0-bbc0-b12bc168b94e" border="0"></a>
+<a href="https://ibb.co/f8KN8Lf"><img src="https://i.ibb.co/SQ1mQGb/8e46588b-8671-4993-9204-f6f1b71f6bfb.jpg" alt="8e46588b-8671-4993-9204-f6f1b71f6bfb" border="0"></a>
