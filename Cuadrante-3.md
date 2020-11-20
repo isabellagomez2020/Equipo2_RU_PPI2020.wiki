@@ -38,3 +38,8 @@
 <a href="https://ibb.co/1d18SdN"><img src="https://i.ibb.co/jWmgpWY/d598438d-ec9a-4169-8fa4-dba1ba64c10c.jpg" alt="d598438d-ec9a-4169-8fa4-dba1ba64c10c" border="0"></a>
 <h2>Tabla Cliente</h2>
 <a href="https://ibb.co/Jvzb1Ny"><img src="https://i.ibb.co/StK1j2d/f054f7ce-942f-43e0-9fa1-509a2ba4bc81.jpg" alt="f054f7ce-942f-43e0-9fa1-509a2ba4bc81" border="0"></a>
+
+# Validaciones 
+<a href="https://ibb.co/QJgyJxq"><img src="https://i.ibb.co/K5PT58Q/Captura5.png" alt="Captura5" border="0"></a>
+<a href="https://ibb.co/8N8LZRN"><img src="https://i.ibb.co/JmkwJbm/Captura6.png" alt="Captura6" border="0"></a>
+<a href="https://ibb.co/xq2RKdK"><img src="https://i.ibb.co/3mTL5Q5/Captura7.png" alt="Captura7" border="0"></a>
