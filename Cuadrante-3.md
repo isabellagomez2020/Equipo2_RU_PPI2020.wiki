@@ -3,13 +3,21 @@
 # Servicios Backend
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/bv5NMZy/Captura11.png" alt="Captura11" border="0"></a>
+
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/JpbtMyT/Captura12.png" alt="Captura12" border="0"></a>
+
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/9TPTvSK/13.png" alt="13" border="0"></a>
+
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/vxD9Cqf/Captura14.png" alt="Captura14" border="0"></a>
+
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/tB0z75W/15.png" alt="15" border="0"></a>
+
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/dBP37hr/Captura16.png" alt="Captura16" border="0"></a>
+
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/JjmV4WQ/17.png" alt="17" border="0"></a>
+
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/QvkNZpx/18.png" alt="18" border="0"></a>
+
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/XxpF0HG/19.png" alt="19" border="0"></a>
 
 # Modelo entidad-relación
@@ -18,7 +26,10 @@
 
 # Diseño del modelo lógico de datos 
 
+<a href="https://ibb.co/qmXvzq3"><img src="https://i.ibb.co/Zct034p/66d5c0c9-ba2a-4d87-9d2a-962576bf7507.jpg" alt="66d5c0c9-ba2a-4d87-9d2a-962576bf7507" border="0"></a>
+
 # Construcción de la BD haciendo uso de MySQL
+
 <h2>Tabla Venta</h2>
 <a href="https://ibb.co/PgNDkcD"><img src="https://i.ibb.co/hVyY0BY/8eeaed04-0556-41af-b4bd-d0db02479539.jpg" alt="8eeaed04-0556-41af-b4bd-d0db02479539" border="0"></a>
 <h2>Tabla Producto</h2>
