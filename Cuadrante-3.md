@@ -26,7 +26,7 @@
 
 # Diseño del modelo lógico de datos 
 
-<a href="https://ibb.co/qmXvzq3"><img src="https://i.ibb.co/Zct034p/66d5c0c9-ba2a-4d87-9d2a-962576bf7507.jpg" alt="66d5c0c9-ba2a-4d87-9d2a-962576bf7507" border="0"></a>
+<a href="https://ibb.co/fHMyCQt"><img src="https://i.ibb.co/tDBvb3c/Whats-App-Image-2020-11-26-at-18-03-23.jpg" alt="Whats-App-Image-2020-11-26-at-18-03-23" border="0" /></a>
 
 # Construcción de la BD haciendo uso de MySQL
 
