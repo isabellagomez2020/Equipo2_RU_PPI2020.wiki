@@ -31,13 +31,13 @@
 # Construcción de la BD haciendo uso de MySQL
 
 <h2>Tabla Venta</h2>
-<a href="https://ibb.co/PgNDkcD"><img src="https://i.ibb.co/hVyY0BY/8eeaed04-0556-41af-b4bd-d0db02479539.jpg" alt="8eeaed04-0556-41af-b4bd-d0db02479539" border="0"></a>
+<a href="https://ibb.co/x2sL8M0"><img src="https://i.ibb.co/4FftgjG/Screenshot-3.png" alt="Screenshot-3" border="0"></a>
 <h2>Tabla Producto</h2>
 <a href="https://ibb.co/wdtzy5X"><img src="https://i.ibb.co/Rg8D2Rm/85e9dd59-6683-4d81-ac41-5110307f3a59.jpg" alt="85e9dd59-6683-4d81-ac41-5110307f3a59" border="0"></a>
 <h2>Tabla Usuario</h2>
-<a href="https://ibb.co/1d18SdN"><img src="https://i.ibb.co/jWmgpWY/d598438d-ec9a-4169-8fa4-dba1ba64c10c.jpg" alt="d598438d-ec9a-4169-8fa4-dba1ba64c10c" border="0"></a>
+<a href="https://ibb.co/TPp2RkG"><img src="https://i.ibb.co/F8N3JK1/Screenshot-2.png" alt="Screenshot-2" border="0"></a>
 <h2>Tabla Cliente</h2>
-<a href="https://ibb.co/Jvzb1Ny"><img src="https://i.ibb.co/StK1j2d/f054f7ce-942f-43e0-9fa1-509a2ba4bc81.jpg" alt="f054f7ce-942f-43e0-9fa1-509a2ba4bc81" border="0"></a>
+<a href="https://ibb.co/PzBDTg2"><img src="https://i.ibb.co/mFQNv4n/Screenshot-23.png" alt="Screenshot-23" border="0"></a>
 
 # Validaciones 
 <a href="https://ibb.co/QJgyJxq"><img src="https://i.ibb.co/K5PT58Q/Captura5.png" alt="Captura5" border="0"></a>
