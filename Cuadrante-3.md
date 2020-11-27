@@ -22,7 +22,7 @@
 
 # Modelo entidad-relación
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/9ybkxsM/5ca58b66-57e6-4eff-99fe-743b9ee28a79.jpg" alt="5ca58b66-57e6-4eff-99fe-743b9ee28a79" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/hHm45Ct/Whats-App-Image-2020-11-26-at-18-03-09.jpg" alt="Whats-App-Image-2020-11-26-at-18-03-09" border="0"></a>
 
 # Diseño del modelo lógico de datos 
 
